@@ -32,11 +32,11 @@ During sprint planning, 3 point stories are being actively monitored for whether
 
 ## Sprint Epics
 
-***Epics*** are a mechanism of grouping stories into buckets of long-running developmental tracks. By default, we always have at least one Epic for EVE-OS and one Epic for ZEDCloud (these are catch-all buckets for stories that don’t fit neatly into more precise buckets). An example of a specific Epic is “Storage,” which tracks our end-to-end rearchitecting of Storage subsystems in EVE-OS and ZEDCloud. New Epics are rarely created, and when they are needed, they MUST be discussed at the Sprint Planning meeting. Each Epic MUST have a Project Lead name associated with it.
+***Epics*** are a mechanism of grouping stories into buckets of long-running developmental tracks. By default, we always have at least one Epic for XXX and one Epic for YYY (these are catch-all buckets for stories that don’t fit neatly into more precise buckets). An example of a specific Epic is “Storage,” which tracks our end-to-end rearchitecting of Storage subsystems in XXX and YYY. New Epics are rarely created, and when they are needed, they MUST be discussed at the Sprint Planning meeting. Each Epic MUST have a Project Lead name associated with it.
 
 ## Sprint Planning
 
-We expect that before an official sprint planning, each project lead has gone through the process of scoring and prioritizing stories that are going to be proposed for the next sprint. Dima and Robert are responsible for making sure that this process converges between different project leads, and they are also responsible for catch-all Epics (EVE-OS and ZEDCloud). Proposed stories MUST be arranged in the icebox above the delimiter so that they can be reviewed by Product Owners (Roman and Padraig) before the sprint planning.
+We expect that before an official sprint planning, each project lead has gone through the process of scoring and prioritizing stories that are going to be proposed for the next sprint. Dima and Robert are responsible for making sure that this process converges between different project leads, and they are also responsible for catch-all Epics (XXX and YYY). Proposed stories MUST be arranged in the icebox above the delimiter so that they can be reviewed by Product Owners (Roman and Padraig) before the sprint planning.
 
 There MUST be enough demoable stories proposed for each sprint.
 
