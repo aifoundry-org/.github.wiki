@@ -4,3 +4,16 @@
 * Vulcan
 * Kompute
 * https://uxlfoundation.org/
+* Torch Backends
+   * cpu
+   * cuda
+   * cudnn
+   * cusparselt
+   * mha
+   * mps
+   * mkl
+   * mkldnn
+   * nnpack
+   * openmp
+   * opt_einsum
+   * xeon
